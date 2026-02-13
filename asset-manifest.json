@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/person-class-hierarchy/static/css/main.ef776899.css",
+    "main.js": "/person-class-hierarchy/static/js/main.a2d118b2.js",
+    "static/js/453.b0bedc06.chunk.js": "/person-class-hierarchy/static/js/453.b0bedc06.chunk.js",
+    "index.html": "/person-class-hierarchy/index.html",
+    "main.ef776899.css.map": "/person-class-hierarchy/static/css/main.ef776899.css.map",
+    "main.a2d118b2.js.map": "/person-class-hierarchy/static/js/main.a2d118b2.js.map",
+    "453.b0bedc06.chunk.js.map": "/person-class-hierarchy/static/js/453.b0bedc06.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ef776899.css",
+    "static/js/main.a2d118b2.js"
+  ]
+}
